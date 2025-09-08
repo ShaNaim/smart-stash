@@ -3,6 +3,9 @@
   "version": "0.0.1",
   "main": "index.js",
   "scripts": {
+    "dev": "vite",
+    "build": "rm -rf dist && vite build && cp public/manifest.json dist/ && if [ -d 'dist/src' ]; then mv dist/src/* dist/ && rmdir dist/src; fi && ls -la dist/",
+    "preview": "vite preview",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
